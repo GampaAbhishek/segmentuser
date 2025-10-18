@@ -40,6 +40,7 @@ A modern, production-ready web application for creating and managing customer se
 ## 🚀 Quick Start
 
 ### Prerequisites
+
 - Node.js 20.x or higher
 - npm or yarn package manager
 
@@ -126,21 +127,21 @@ abhishek/
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
-|------------|---------|
-| **Next.js 15** | React framework with App Router |
-| **React 19** | UI library with latest features |
-| **TypeScript** | Type-safe JavaScript |
-| **Tailwind CSS 4** | Utility-first CSS framework |
-| **React Icons** | Icon library (Feather icons) |
-| **Local Storage** | Browser-based data persistence |
+| Technology         | Purpose                         |
+| ------------------ | ------------------------------- |
+| **Next.js 15**     | React framework with App Router |
+| **React 19**       | UI library with latest features |
+| **TypeScript**     | Type-safe JavaScript            |
+| **Tailwind CSS 4** | Utility-first CSS framework     |
+| **React Icons**    | Icon library (Feather icons)    |
+| **Local Storage**  | Browser-based data persistence  |
 
 ## 🔧 Utilities & Hooks
 
 ### Custom Hooks
 
 ```typescript
-import { useSegments, useCustomSchemas, useDebounce } from '@/utils/hooks';
+import { useSegments, useCustomSchemas, useDebounce } from "@/utils/hooks";
 
 // Manage segments with auto-refresh
 const { segments, deleteSegment, refreshSegments } = useSegments();
@@ -155,7 +156,7 @@ const debouncedSearch = useDebounce(searchQuery, 300);
 ### Validation
 
 ```typescript
-import { validateSegmentName, validateSchemas } from '@/utils/validation';
+import { validateSegmentName, validateSchemas } from "@/utils/validation";
 
 const result = validateSegmentName(name, existingNames);
 if (!result.isValid) {
@@ -166,7 +167,7 @@ if (!result.isValid) {
 ### Helpers
 
 ```typescript
-import { formatDate, downloadJSON, copyToClipboard } from '@/utils/helpers';
+import { formatDate, downloadJSON, copyToClipboard } from "@/utils/helpers";
 
 // Format dates
 const formatted = formatDate(segment.created_at);
@@ -181,6 +182,7 @@ await copyToClipboard(JSON.stringify(segment));
 ## 🧪 Testing
 
 ### Manual Testing Checklist
+
 - [ ] Create a new segment
 - [ ] Add multiple schemas
 - [ ] Create custom schema
@@ -191,6 +193,7 @@ await copyToClipboard(JSON.stringify(segment));
 - [ ] Test responsiveness
 
 ### Browser Compatibility
+
 - ✅ Chrome/Edge (latest)
 - ✅ Firefox (latest)
 - ✅ Safari (latest)
@@ -207,6 +210,7 @@ await copyToClipboard(JSON.stringify(segment));
 ## 📝 Documentation
 
 Additional documentation files:
+
 - `CODE_IMPROVEMENTS.md` - Technical implementation details
 - `IMPROVEMENTS_COMPARISON.md` - Visual before/after comparisons
 - `ENHANCEMENT_SUMMARY.md` - Complete enhancement summary
@@ -226,6 +230,7 @@ The easiest way to deploy your Next.js app:
 ### Other Platforms
 
 This app can also be deployed to:
+
 - **Netlify** - Automatic deployments from Git
 - **Railway** - Full-stack deployment platform
 - **Heroku** - Cloud platform with Node.js support
@@ -248,6 +253,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 👨‍💻 Author
 
 **Abhishek Gampa**
+
 - GitHub: [@AbhishekGampa](https://github.com/AbhishekGampa)
 - Repository: [segmentuser](https://github.com/AbhishekGampa/segmentuser)
 
@@ -261,6 +267,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 📞 Support
 
 For issues, questions, or suggestions:
+
 - Open an [issue](https://github.com/AbhishekGampa/segmentuser/issues) on GitHub
 - Check the documentation files in the repository
 - Review inline code comments
